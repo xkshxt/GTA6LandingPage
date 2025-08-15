@@ -1,0 +1,1 @@
+zoom screen to 50%, currently not responsive, made for larger screens
